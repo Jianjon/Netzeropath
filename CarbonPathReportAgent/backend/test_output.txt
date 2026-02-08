@@ -1,0 +1,154 @@
+[Firebase] Attempting to initialize...
+[Firebase] Service account path: /Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/service-account.json
+[Firebase] ✅ Initialized successfully
+[RAGService] Initialized with API Key: AIzaS...39 chars
+[RAGService] Initialized with API Key: AIzaS...39 chars
+--- Starting Content Indexer Test ---
+1. Indexing Governance Output...
+[RAGService] Indexing content: [Generated] Governance Structure (test_project_indexer_001) (generated_test_project_indexer_001_GovernanceOutput)
+[RAGService] Deleted 0 chunks for document: generated_test_project_indexer_001_GovernanceOutput
+[RAGService] Indexing 2 chunks for document: [Generated] Governance Structure (test_project_indexer_001)
+[RAGService] Failed to generate embedding: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [400 Bad Request] API Key not found. Please pass a valid API key. [{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API Key not found. Please pass a valid API key."}]
+    at handleResponseNotOk (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async makeRequest (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async embedContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:1315:22)
+    at async RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:40:28)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexGovernance (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:108:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:20:5) {
+  status: 400,
+  statusText: 'Bad Request',
+  errorDetails: [
+    {
+      '@type': 'type.googleapis.com/google.rpc.ErrorInfo',
+      reason: 'API_KEY_INVALID',
+      domain: 'googleapis.com',
+      metadata: [Object]
+    },
+    {
+      '@type': 'type.googleapis.com/google.rpc.LocalizedMessage',
+      locale: 'en-US',
+      message: 'API Key not found. Please pass a valid API key.'
+    }
+  ]
+}
+[RAGService] Failed to process chunk 0: Error: 向量化失敗
+    at RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:44:19)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexGovernance (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:108:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:20:5)
+[RAGService] Failed to generate embedding: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [400 Bad Request] API Key not found. Please pass a valid API key. [{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API Key not found. Please pass a valid API key."}]
+    at handleResponseNotOk (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async makeRequest (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async embedContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:1315:22)
+    at async RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:40:28)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexGovernance (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:108:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:20:5) {
+  status: 400,
+  statusText: 'Bad Request',
+  errorDetails: [
+    {
+      '@type': 'type.googleapis.com/google.rpc.ErrorInfo',
+      reason: 'API_KEY_INVALID',
+      domain: 'googleapis.com',
+      metadata: [Object]
+    },
+    {
+      '@type': 'type.googleapis.com/google.rpc.LocalizedMessage',
+      locale: 'en-US',
+      message: 'API Key not found. Please pass a valid API key.'
+    }
+  ]
+}
+[RAGService] Failed to process chunk 1: Error: 向量化失敗
+    at RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:44:19)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexGovernance (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:108:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:20:5)
+[RAGService] Successfully indexed 2 chunks
+[ContentIndexer] Indexed Governance Output for project test_project_indexer_001
+2. Indexing Risk Library...
+[RAGService] Indexing content: [Generated] Risk Library (test_project_indexer_001) (generated_test_project_indexer_001_RiskLibrary)
+[RAGService] Deleted 0 chunks for document: generated_test_project_indexer_001_RiskLibrary
+[RAGService] Indexing 2 chunks for document: [Generated] Risk Library (test_project_indexer_001)
+[RAGService] Failed to generate embedding: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [400 Bad Request] API Key not found. Please pass a valid API key. [{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API Key not found. Please pass a valid API key."}]
+    at handleResponseNotOk (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async makeRequest (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async embedContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:1315:22)
+    at async RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:40:28)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexRiskLibrary (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:60:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:47:5) {
+  status: 400,
+  statusText: 'Bad Request',
+  errorDetails: [
+    {
+      '@type': 'type.googleapis.com/google.rpc.ErrorInfo',
+      reason: 'API_KEY_INVALID',
+      domain: 'googleapis.com',
+      metadata: [Object]
+    },
+    {
+      '@type': 'type.googleapis.com/google.rpc.LocalizedMessage',
+      locale: 'en-US',
+      message: 'API Key not found. Please pass a valid API key.'
+    }
+  ]
+}
+[RAGService] Failed to process chunk 0: Error: 向量化失敗
+    at RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:44:19)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexRiskLibrary (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:60:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:47:5)
+[RAGService] Failed to generate embedding: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [400 Bad Request] API Key not found. Please pass a valid API key. [{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API Key not found. Please pass a valid API key."}]
+    at handleResponseNotOk (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async makeRequest (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async embedContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/node_modules/@google/generative-ai/dist/index.js:1315:22)
+    at async RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:40:28)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexRiskLibrary (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:60:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:47:5) {
+  status: 400,
+  statusText: 'Bad Request',
+  errorDetails: [
+    {
+      '@type': 'type.googleapis.com/google.rpc.ErrorInfo',
+      reason: 'API_KEY_INVALID',
+      domain: 'googleapis.com',
+      metadata: [Object]
+    },
+    {
+      '@type': 'type.googleapis.com/google.rpc.LocalizedMessage',
+      locale: 'en-US',
+      message: 'API Key not found. Please pass a valid API key.'
+    }
+  ]
+}
+[RAGService] Failed to process chunk 1: Error: 向量化失敗
+    at RAGService.generateEmbedding (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:44:19)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RAGService.indexDocument (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:64:35)
+    at async RAGService.indexContent (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/RAGService.ts:111:9)
+    at async ContentIndexer.indexRiskLibrary (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/services/ContentIndexer.ts:60:13)
+    at async testContentIndexer (/Users/jon/Desktop/Antigravity開發/NetZeroPath ESGxAgent/backend/src/scripts/test-content-indexer.ts:47:5)
+[RAGService] Successfully indexed 2 chunks
+[ContentIndexer] Indexed Risk Library for project test_project_indexer_001
+3. Verifying Firestore Data...
+- Governance Chunks: 0 (Expected: 2)
+- Risk Library Chunks: 0 (Expected: 2)
+--- Test Complete ---

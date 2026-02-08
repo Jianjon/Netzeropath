@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/uuid": "^10.0.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "uuid": "^13.0.0"
+  }
+}

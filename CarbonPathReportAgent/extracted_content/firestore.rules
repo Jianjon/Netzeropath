@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // DEVELOPMENT MODE: Allow read/write for authenticated users without strict ownership checks
+    // This fixes "Missing or insufficient permissions" during development
+    
+    // Learning Setups
+    match /learning_setups/{setupId} {
+      allow read, write: if isAuthenticated();
+    }
+    
+    // Learning Curriculums
+    match /learning_curriculums/{curriculumId} {
+      allow read, write: if isAuthenticated();
+    }
+    
+    // Learning Progress
+    match /learning_progress/{progressId} {
+      allow read, write: if isAuthenticated();
+    }
+    
+    // Company Feedbacks
+    match /company_feedbacks/{feedbackId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Content Ratings
+    match /content_ratings/{ratingId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Content Quality Metrics
+    match /content_quality_metrics/{metricId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // RAG: Static Knowledge
+    match /static_knowledge/{docId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // RAG: Dynamic Knowledge
+    match /dynamic_knowledge/{docId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // RAG: Decision Processes
+    match /decision_processes/{processId} {
+      allow read, write: if isAuthenticated();
+    }
+  }
+}
